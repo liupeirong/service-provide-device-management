@@ -1,0 +1,7 @@
+# commented out specit related files to keep the samples simple and clean
+speckit**
+.specify/**
+specs/**
+.vscode/**
+
+customer_onboard_parameters.json

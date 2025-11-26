@@ -1,0 +1,27 @@
+{
+  "$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+  "contentVersion": "1.0.0.0",
+  "parameters": {
+    "mspOfferName": {
+      "value": "<Service Provider's offer name, ex. ZavaRobotManager>"
+    },
+    "rgName": {
+      "value": "<Azure resource group name the service provider will be granted access to>"
+    },
+    "mspOfferDescription": {
+      "value": "<Offer description: ex. A service provided by Zava Robotics to manage a fleet of robots>"
+    },
+    "managedByTenantId": {
+      "value": "<Tenant ID of the service provider>"
+    },
+    "authorizations": {
+      "value": [
+        {
+          "principalId": "<Object ID of an Entra ID principal, ex. user or group>",
+          "roleDefinitionId": "<ID of Azure RBAC roles, ex. https://learn.microsoft.com/en-us/azure/role-based-access-control/built-in-roles>",
+          "principalIdDisplayName": "zava-robot-manager"
+        }
+      ]
+    }
+  }
+}
