@@ -98,7 +98,9 @@ To simulate the robots, this repo provides two mock services:
  the dataflow that sends data to the service provider's tenant if any,
  and revoke Fabric access to the service provider**.
 
-## Troubleshooting tips
+## Troubleshooting tips and known issues
 
 - If you use AIO `Asset` as the data source in a data flow, make sure your source data is in the topic `azure-iot-operations/data/<asset-name>`.
 Otherwise, explicitly specify the topic of your data source.
+- At the time of this writing, a service provider cannot access a customer's
+Microsoft Fabric portal or AIO Grafana dashboard with just Lighthouse.
